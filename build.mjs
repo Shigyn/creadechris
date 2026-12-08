@@ -121,7 +121,7 @@ const ENTITE = {
   address: { '@type': 'PostalAddress', addressLocality: E.ville, postalCode: E.codePostal, addressRegion: 'Provence-Alpes-Côte d’Azur', addressCountry: 'FR' },
   areaServed: ['Lançon-de-Provence', 'Salon-de-Provence', 'Pélissanne', 'La Fare-les-Oliviers', 'Rognac', 'Berre-l’Étang', 'Bouches-du-Rhône'].map((v) => ({ '@type': 'Place', name: v })),
   sameAs: [E.facebook, E.instagram],
-  makesOffer: CARTE.flatMap((g) => g.articles).filter((a) => a[2] !== null).map(([, n, p]) => ({ '@type': 'Offer', price: p, priceCurrency: 'EUR', itemOffered: { '@type': 'Product', name: n } })),
+  makesOffer: CARTE.flatMap((g) => g.articles).filter((a) => a[2] !== null).map(([, n, p]) => ({ '@type': 'Offer', price: p, priceCurrency: 'EUR', itemOffered: { '@type': 'Service', name: n } })),
 };
 
 /* ---------------- gabarit ---------------- */
