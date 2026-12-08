@@ -252,8 +252,8 @@ const PAGES = [];
 const ajouter = (ch, o) => PAGES.push([ch, o]);
 
 ajouter('', {
-  titre: 'Créa de Chris — Articles bébé personnalisés et retouches, Lançon-de-Provence',
-  description: 'Gigoteuses, sacs à langer, doudous, bavoirs brodés au prénom : des articles bébé faits main à Lançon-de-Provence, près de Salon, avec tous les prix. Retouches et sur mesure.',
+  titre: 'Créa de Chris — Articles bébé personnalisés, Lançon-de-Provence',
+  description: 'Gigoteuses, sacs à langer, doudous, bavoirs brodés au prénom : articles bébé faits main à Lançon-de-Provence, avec les prix. Retouches et sur mesure.',
   schemas: [{ '@type': 'WebSite', url: URL_SITE, name: E.nom, inLanguage: 'fr-FR' }],
   classe: 'accueil',
   corps: (r) => `
